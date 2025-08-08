@@ -1,0 +1,6 @@
+@ApexBiApi_HostAddress = http://localhost:5115
+
+GET {{ApexBiApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
